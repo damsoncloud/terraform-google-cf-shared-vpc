@@ -16,7 +16,7 @@ module "bootstrap" {
 
 module "organization" {
   source  = "damsoncloud/cf-organization/google"
-  version = "0.7.0"
+  version = "0.7.2"
 
   organization_id     = var.organization_id
   domain              = var.domain
