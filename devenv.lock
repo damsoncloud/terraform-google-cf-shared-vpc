@@ -3,11 +3,11 @@
     "devenv": {
       "locked": {
         "dir": "src/modules",
-        "lastModified": 1796228890,
-        "narHash": "sha256-faUKt1h9YsgD297YVubEONouvopJa2JgtNjb4YBsAh8=",
+        "lastModified": 1796989188,
+        "narHash": "sha256-GXLmgvL+q1HcOgZ0b92wYxSNJJbY7z+E5nJaZRQ1ksY=",
         "owner": "cachix",
         "repo": "devenv",
-        "rev": "a025877b8bdbb50e5c372a91414f8351ad35e442",
+        "rev": "228d42243057648c20f75ce14b8b73ec2368f96c",
         "type": "github"
       },
       "original": {
@@ -21,17 +21,17 @@
       "flake": false,
       "locked": {
         "dir": "devenvbase",
-        "lastModified": 1796392768,
-        "narHash": "sha256-Vb/pDCqNYuo2OlwhEFL3CWUA4feHlCOluLrCSoI3KT0=",
+        "lastModified": 1797242415,
+        "narHash": "sha256-D891CV5iXyIlArzer+3SBJnlwZIyBKKhuLrod2h0Fnk=",
         "owner": "damsoncloud",
         "repo": "dcp.sdlc",
-        "rev": "dfbc0b7962b32decff0fa3d2243df3e2314a3f35",
+        "rev": "47555a4aefeea2673bd3c9a6ca7980b511cdf55c",
         "type": "github"
       },
       "original": {
         "dir": "devenvbase",
         "owner": "damsoncloud",
-        "ref": "v2.6.2",
+        "ref": "v2.9.0",
         "repo": "dcp.sdlc",
         "type": "github"
       }
@@ -76,11 +76,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795742716,
-        "narHash": "sha256-ddfB/7u6gJk6VjxNOZit/MZssPhnFzC8BI5lfp6TuIk=",
+        "lastModified": 1796777749,
+        "narHash": "sha256-qcyNjaO/v0malsq7dh6Q8xyRVg1Q5GuRKPokD8iQVCM=",
         "owner": "cachix",
         "repo": "git-hooks.nix",
-        "rev": "26f3f17f0d64137a569aa30ad953a59ab6662be2",
+        "rev": "98ad280009bf252197b1ea9f47830b1792c48659",
         "type": "github"
       },
       "original": {
@@ -146,11 +146,11 @@
         "nixpkgs": "nixpkgs_2"
       },
       "locked": {
-        "lastModified": 1795162480,
-        "narHash": "sha256-Yuj3BarDzdSQa6KqfJQgWKBusEku+w/JCNb9VCPIvlU=",
+        "lastModified": 1796771619,
+        "narHash": "sha256-7YHOqIuRL4HKSvp6lGntI7DoBIBDVyD3bSUjV2Sseg4=",
         "owner": "cachix",
         "repo": "nixpkgs-python",
-        "rev": "bd2cb9c719f07bdd8405d2fe8274c965fe990113",
+        "rev": "45f7931c711da3d1152ca975dc3258de13ca4948",
         "type": "github"
       },
       "original": {
