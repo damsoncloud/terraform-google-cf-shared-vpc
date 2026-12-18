@@ -95,8 +95,8 @@ The repository uses [devenv](https://devenv.sh) with the shared [devenvbase](htt
 * `devenv test` runs the git hooks and tests.
 * `terraform_docs` regenerates the inputs and outputs above, which the `terraform-docs` git hook also does on commit.
 
-The weekly `dcp.sdlc check` workflow opens an issue when a newer dcp.sdlc release is available. Upgrade with `devenv shell -- dcp_sdlc_upgrade_pr`, which also updates
-the devenv inputs, runs the tests and opens a pull request.
+An upgrade pull request is opened automatically when a newer dcp.sdlc release is available. To upgrade sooner, run `devenv shell -- dcp_sdlc_upgrade_pr`, which also updates the
+devenv inputs, runs the tests and opens a pull request.
 
 ## Licence
 
